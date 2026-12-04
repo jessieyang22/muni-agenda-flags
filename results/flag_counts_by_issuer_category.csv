@@ -1,0 +1,12 @@
+issuer,debt,pension_opeb,budget_stress,ratings,litigation,labor,utility_rates,emergency
+"City of Seattle, WA",4,5,2,0,3,9,2,0
+"City of Alameda, CA",2,4,5,0,5,10,2,0
+"King County, WA",1,0,3,0,0,19,5,0
+"City of San Jose, CA",3,10,1,0,10,3,7,0
+"City of Boston, MA",0,12,16,0,4,33,0,0
+"City of Pittsburgh, PA",3,5,0,0,57,0,0,0
+"City of Columbus, OH",16,6,6,0,16,18,4,1
+"City of Oakland, CA",6,8,10,1,29,21,1,0
+"City of Phoenix, AZ",14,11,0,0,44,5,4,1
+"City and County of Denver, CO",18,1,2,1,59,3,0,1
+"City of Milwaukee, WI",25,7,6,6,55,2,2,0

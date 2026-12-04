@@ -1,0 +1,277 @@
+issuer,cat,month,matters
+"City and County of Denver, CO",budget_stress,2025-12,1
+"City and County of Denver, CO",budget_stress,2026-10,1
+"City and County of Denver, CO",debt,2026-01,1
+"City and County of Denver, CO",debt,2026-02,1
+"City and County of Denver, CO",debt,2026-03,2
+"City and County of Denver, CO",debt,2026-07,3
+"City and County of Denver, CO",debt,2026-09,3
+"City and County of Denver, CO",debt,2026-10,1
+"City and County of Denver, CO",debt,2026-11,6
+"City and County of Denver, CO",debt,2026-12,1
+"City and County of Denver, CO",emergency,2026-02,1
+"City and County of Denver, CO",labor,2025-12,1
+"City and County of Denver, CO",labor,2026-03,1
+"City and County of Denver, CO",labor,2026-11,1
+"City and County of Denver, CO",litigation,2025-12,2
+"City and County of Denver, CO",litigation,2026-01,11
+"City and County of Denver, CO",litigation,2026-02,3
+"City and County of Denver, CO",litigation,2026-03,1
+"City and County of Denver, CO",litigation,2026-04,2
+"City and County of Denver, CO",litigation,2026-05,2
+"City and County of Denver, CO",litigation,2026-06,19
+"City and County of Denver, CO",litigation,2026-07,7
+"City and County of Denver, CO",litigation,2026-08,3
+"City and County of Denver, CO",litigation,2026-10,5
+"City and County of Denver, CO",litigation,2026-11,3
+"City and County of Denver, CO",litigation,2026-12,1
+"City and County of Denver, CO",pension_opeb,2026-12,1
+"City and County of Denver, CO",ratings,2026-11,1
+"City of Alameda, CA",budget_stress,2026-05,1
+"City of Alameda, CA",budget_stress,2026-06,2
+"City of Alameda, CA",budget_stress,2026-07,1
+"City of Alameda, CA",budget_stress,2026-10,1
+"City of Alameda, CA",debt,2026-07,2
+"City of Alameda, CA",labor,2025-12,2
+"City of Alameda, CA",labor,2026-01,3
+"City of Alameda, CA",labor,2026-02,3
+"City of Alameda, CA",labor,2026-04,1
+"City of Alameda, CA",labor,2026-09,1
+"City of Alameda, CA",litigation,2026-06,1
+"City of Alameda, CA",litigation,2026-07,2
+"City of Alameda, CA",litigation,2026-10,2
+"City of Alameda, CA",pension_opeb,2026-01,1
+"City of Alameda, CA",pension_opeb,2026-02,1
+"City of Alameda, CA",pension_opeb,2026-04,1
+"City of Alameda, CA",pension_opeb,2026-07,1
+"City of Alameda, CA",utility_rates,2026-06,1
+"City of Alameda, CA",utility_rates,2026-07,1
+"City of Boston, MA",budget_stress,2026-02,4
+"City of Boston, MA",budget_stress,2026-03,3
+"City of Boston, MA",budget_stress,2026-04,1
+"City of Boston, MA",budget_stress,2026-05,4
+"City of Boston, MA",budget_stress,2026-09,4
+"City of Boston, MA",labor,2026-02,4
+"City of Boston, MA",labor,2026-03,5
+"City of Boston, MA",labor,2026-04,1
+"City of Boston, MA",labor,2026-05,6
+"City of Boston, MA",labor,2026-09,14
+"City of Boston, MA",labor,2026-10,1
+"City of Boston, MA",labor,2026-11,2
+"City of Boston, MA",litigation,2026-05,2
+"City of Boston, MA",litigation,2026-07,1
+"City of Boston, MA",litigation,2026-10,1
+"City of Boston, MA",pension_opeb,2026-02,1
+"City of Boston, MA",pension_opeb,2026-04,4
+"City of Boston, MA",pension_opeb,2026-05,2
+"City of Boston, MA",pension_opeb,2026-06,2
+"City of Boston, MA",pension_opeb,2026-10,3
+"City of Columbus, OH",budget_stress,2026-05,3
+"City of Columbus, OH",budget_stress,2026-06,1
+"City of Columbus, OH",budget_stress,2026-09,1
+"City of Columbus, OH",budget_stress,2026-10,1
+"City of Columbus, OH",debt,2026-01,2
+"City of Columbus, OH",debt,2026-05,1
+"City of Columbus, OH",debt,2026-09,1
+"City of Columbus, OH",debt,2026-10,12
+"City of Columbus, OH",emergency,2026-10,1
+"City of Columbus, OH",labor,2025-12,3
+"City of Columbus, OH",labor,2026-01,5
+"City of Columbus, OH",labor,2026-03,3
+"City of Columbus, OH",labor,2026-04,1
+"City of Columbus, OH",labor,2026-06,4
+"City of Columbus, OH",labor,2026-09,2
+"City of Columbus, OH",litigation,2025-12,3
+"City of Columbus, OH",litigation,2026-01,1
+"City of Columbus, OH",litigation,2026-03,2
+"City of Columbus, OH",litigation,2026-04,2
+"City of Columbus, OH",litigation,2026-05,2
+"City of Columbus, OH",litigation,2026-06,2
+"City of Columbus, OH",litigation,2026-08,1
+"City of Columbus, OH",litigation,2026-09,1
+"City of Columbus, OH",litigation,2026-11,2
+"City of Columbus, OH",pension_opeb,2026-01,2
+"City of Columbus, OH",pension_opeb,2026-03,1
+"City of Columbus, OH",pension_opeb,2026-09,1
+"City of Columbus, OH",pension_opeb,2026-10,2
+"City of Columbus, OH",utility_rates,2026-11,4
+"City of Milwaukee, WI",budget_stress,2025-12,2
+"City of Milwaukee, WI",budget_stress,2026-05,1
+"City of Milwaukee, WI",budget_stress,2026-10,1
+"City of Milwaukee, WI",budget_stress,2026-11,1
+"City of Milwaukee, WI",budget_stress,2026-12,1
+"City of Milwaukee, WI",debt,2025-12,1
+"City of Milwaukee, WI",debt,2026-01,3
+"City of Milwaukee, WI",debt,2026-03,2
+"City of Milwaukee, WI",debt,2026-05,4
+"City of Milwaukee, WI",debt,2026-06,2
+"City of Milwaukee, WI",debt,2026-07,5
+"City of Milwaukee, WI",debt,2026-08,3
+"City of Milwaukee, WI",debt,2026-09,2
+"City of Milwaukee, WI",debt,2026-11,2
+"City of Milwaukee, WI",debt,2026-12,1
+"City of Milwaukee, WI",labor,2025-12,1
+"City of Milwaukee, WI",labor,2026-02,1
+"City of Milwaukee, WI",litigation,2025-12,7
+"City of Milwaukee, WI",litigation,2026-01,2
+"City of Milwaukee, WI",litigation,2026-02,6
+"City of Milwaukee, WI",litigation,2026-03,4
+"City of Milwaukee, WI",litigation,2026-04,4
+"City of Milwaukee, WI",litigation,2026-05,5
+"City of Milwaukee, WI",litigation,2026-06,1
+"City of Milwaukee, WI",litigation,2026-07,8
+"City of Milwaukee, WI",litigation,2026-09,2
+"City of Milwaukee, WI",litigation,2026-10,9
+"City of Milwaukee, WI",litigation,2026-11,7
+"City of Milwaukee, WI",pension_opeb,2025-12,1
+"City of Milwaukee, WI",pension_opeb,2026-05,4
+"City of Milwaukee, WI",pension_opeb,2026-09,1
+"City of Milwaukee, WI",pension_opeb,2026-12,1
+"City of Milwaukee, WI",ratings,2026-03,1
+"City of Milwaukee, WI",ratings,2026-06,1
+"City of Milwaukee, WI",ratings,2026-08,1
+"City of Milwaukee, WI",ratings,2026-09,1
+"City of Milwaukee, WI",ratings,2026-11,1
+"City of Milwaukee, WI",ratings,2026-12,1
+"City of Milwaukee, WI",utility_rates,2026-05,1
+"City of Milwaukee, WI",utility_rates,2026-12,1
+"City of Oakland, CA",budget_stress,2025-12,1
+"City of Oakland, CA",budget_stress,2026-02,1
+"City of Oakland, CA",budget_stress,2026-03,1
+"City of Oakland, CA",budget_stress,2026-05,3
+"City of Oakland, CA",budget_stress,2026-06,3
+"City of Oakland, CA",budget_stress,2026-11,1
+"City of Oakland, CA",debt,2026-04,1
+"City of Oakland, CA",debt,2026-05,1
+"City of Oakland, CA",debt,2026-06,2
+"City of Oakland, CA",debt,2026-10,2
+"City of Oakland, CA",labor,2025-12,2
+"City of Oakland, CA",labor,2026-02,1
+"City of Oakland, CA",labor,2026-05,2
+"City of Oakland, CA",labor,2026-07,1
+"City of Oakland, CA",labor,2026-09,3
+"City of Oakland, CA",labor,2026-10,4
+"City of Oakland, CA",labor,2026-11,7
+"City of Oakland, CA",labor,2026-12,1
+"City of Oakland, CA",litigation,2025-12,1
+"City of Oakland, CA",litigation,2026-01,4
+"City of Oakland, CA",litigation,2026-02,1
+"City of Oakland, CA",litigation,2026-03,5
+"City of Oakland, CA",litigation,2026-04,3
+"City of Oakland, CA",litigation,2026-05,3
+"City of Oakland, CA",litigation,2026-06,4
+"City of Oakland, CA",litigation,2026-07,2
+"City of Oakland, CA",litigation,2026-09,2
+"City of Oakland, CA",litigation,2026-10,3
+"City of Oakland, CA",litigation,2026-11,1
+"City of Oakland, CA",pension_opeb,2025-12,1
+"City of Oakland, CA",pension_opeb,2026-01,1
+"City of Oakland, CA",pension_opeb,2026-02,1
+"City of Oakland, CA",pension_opeb,2026-06,2
+"City of Oakland, CA",pension_opeb,2026-07,1
+"City of Oakland, CA",pension_opeb,2026-10,2
+"City of Oakland, CA",ratings,2026-01,1
+"City of Oakland, CA",utility_rates,2026-06,1
+"City of Phoenix, AZ",debt,2025-12,1
+"City of Phoenix, AZ",debt,2026-01,2
+"City of Phoenix, AZ",debt,2026-03,1
+"City of Phoenix, AZ",debt,2026-04,1
+"City of Phoenix, AZ",debt,2026-05,1
+"City of Phoenix, AZ",debt,2026-06,2
+"City of Phoenix, AZ",debt,2026-07,1
+"City of Phoenix, AZ",debt,2026-11,5
+"City of Phoenix, AZ",emergency,2026-06,1
+"City of Phoenix, AZ",labor,2026-05,5
+"City of Phoenix, AZ",litigation,2025-12,1
+"City of Phoenix, AZ",litigation,2026-01,3
+"City of Phoenix, AZ",litigation,2026-02,2
+"City of Phoenix, AZ",litigation,2026-03,5
+"City of Phoenix, AZ",litigation,2026-04,2
+"City of Phoenix, AZ",litigation,2026-05,5
+"City of Phoenix, AZ",litigation,2026-06,6
+"City of Phoenix, AZ",litigation,2026-07,3
+"City of Phoenix, AZ",litigation,2026-08,5
+"City of Phoenix, AZ",litigation,2026-09,4
+"City of Phoenix, AZ",litigation,2026-10,4
+"City of Phoenix, AZ",litigation,2026-11,3
+"City of Phoenix, AZ",litigation,2026-12,1
+"City of Phoenix, AZ",pension_opeb,2026-03,1
+"City of Phoenix, AZ",pension_opeb,2026-05,1
+"City of Phoenix, AZ",pension_opeb,2026-06,7
+"City of Phoenix, AZ",pension_opeb,2026-08,1
+"City of Phoenix, AZ",pension_opeb,2026-12,1
+"City of Phoenix, AZ",utility_rates,2026-01,1
+"City of Phoenix, AZ",utility_rates,2026-02,1
+"City of Phoenix, AZ",utility_rates,2026-04,1
+"City of Phoenix, AZ",utility_rates,2026-06,1
+"City of Pittsburgh, PA",debt,2026-02,2
+"City of Pittsburgh, PA",debt,2026-05,1
+"City of Pittsburgh, PA",litigation,2025-12,9
+"City of Pittsburgh, PA",litigation,2026-02,4
+"City of Pittsburgh, PA",litigation,2026-03,4
+"City of Pittsburgh, PA",litigation,2026-04,5
+"City of Pittsburgh, PA",litigation,2026-05,3
+"City of Pittsburgh, PA",litigation,2026-06,9
+"City of Pittsburgh, PA",litigation,2026-07,5
+"City of Pittsburgh, PA",litigation,2026-09,6
+"City of Pittsburgh, PA",litigation,2026-10,8
+"City of Pittsburgh, PA",litigation,2026-11,2
+"City of Pittsburgh, PA",litigation,2026-12,2
+"City of Pittsburgh, PA",pension_opeb,2026-01,2
+"City of Pittsburgh, PA",pension_opeb,2026-02,1
+"City of Pittsburgh, PA",pension_opeb,2026-09,1
+"City of Pittsburgh, PA",pension_opeb,2026-10,1
+"City of San Jose, CA",budget_stress,2026-02,1
+"City of San Jose, CA",debt,2026-04,2
+"City of San Jose, CA",debt,2026-09,1
+"City of San Jose, CA",labor,2025-12,2
+"City of San Jose, CA",labor,2026-02,1
+"City of San Jose, CA",litigation,2026-01,1
+"City of San Jose, CA",litigation,2026-04,3
+"City of San Jose, CA",litigation,2026-06,2
+"City of San Jose, CA",litigation,2026-08,1
+"City of San Jose, CA",litigation,2026-11,2
+"City of San Jose, CA",litigation,2026-12,1
+"City of San Jose, CA",pension_opeb,2025-12,1
+"City of San Jose, CA",pension_opeb,2026-02,1
+"City of San Jose, CA",pension_opeb,2026-04,1
+"City of San Jose, CA",pension_opeb,2026-08,1
+"City of San Jose, CA",pension_opeb,2026-09,1
+"City of San Jose, CA",pension_opeb,2026-10,1
+"City of San Jose, CA",pension_opeb,2026-11,4
+"City of San Jose, CA",utility_rates,2026-02,2
+"City of San Jose, CA",utility_rates,2026-03,1
+"City of San Jose, CA",utility_rates,2026-05,1
+"City of San Jose, CA",utility_rates,2026-06,3
+"City of Seattle, WA",budget_stress,2025-12,1
+"City of Seattle, WA",budget_stress,2026-07,1
+"City of Seattle, WA",debt,2026-11,4
+"City of Seattle, WA",labor,2025-12,3
+"City of Seattle, WA",labor,2026-04,1
+"City of Seattle, WA",labor,2026-07,3
+"City of Seattle, WA",labor,2026-09,1
+"City of Seattle, WA",labor,2026-11,1
+"City of Seattle, WA",litigation,2026-02,1
+"City of Seattle, WA",litigation,2026-03,1
+"City of Seattle, WA",litigation,2026-08,1
+"City of Seattle, WA",pension_opeb,2025-12,1
+"City of Seattle, WA",pension_opeb,2026-11,4
+"City of Seattle, WA",utility_rates,2026-05,1
+"City of Seattle, WA",utility_rates,2026-07,1
+"King County, WA",budget_stress,2026-04,1
+"King County, WA",budget_stress,2026-06,1
+"King County, WA",budget_stress,2026-10,1
+"King County, WA",debt,2026-05,1
+"King County, WA",labor,2025-12,3
+"King County, WA",labor,2026-04,2
+"King County, WA",labor,2026-06,2
+"King County, WA",labor,2026-07,3
+"King County, WA",labor,2026-08,1
+"King County, WA",labor,2026-09,4
+"King County, WA",labor,2026-10,1
+"King County, WA",labor,2026-11,3
+"King County, WA",utility_rates,2026-02,1
+"King County, WA",utility_rates,2026-03,1
+"King County, WA",utility_rates,2026-04,1
+"King County, WA",utility_rates,2026-05,1
+"King County, WA",utility_rates,2026-06,1
